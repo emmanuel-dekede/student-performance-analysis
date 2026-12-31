@@ -93,6 +93,23 @@ This project provided an opportunity to apply spreadsheet-based analytical techn
 
 One important finding was the strong positive relationship between first-period and final grades. The project also reinforced the importance of interpreting statistical findings carefully and avoiding conclusions that go beyond the available evidence.
 
+## Project Visualisations
+### Average Final Grade by School
+
+![Average by Schools](visualisations/Average%20by%20Schools.png)
+
+### Average Final Grade by Gender
+
+![Average Final Grade by Gender](visualisations/Average%20Final%20Grade%20by%20Gender.png)
+
+### Average Final Grade by Absence
+
+![Average Final Grades By Absence](visualisations/Average%20Final%20Grades%20By%20Absence%20.png)
+
+### Relationship Between First Period and Final Grade
+
+![Relationship Between First Period and the Final Grade](visualisations/Relationship%20Between%20First%20Period%20and%20the%20Final%20Grade.png)
+
 ## Dataset Source
 
 Cortez, P. (2008). *Student Performance* *[Dataset].* UCI Machine Learning Repository.
@@ -106,3 +123,4 @@ https://doi.org/10.24432/C5TG7T
 Data Analysis Portfolio Project | 2026
 
 **Author:** Emmanuel Oyindenyefa Dekede
+
